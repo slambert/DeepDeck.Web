@@ -1,7 +1,6 @@
 import { Component, OnInit, Inject } from '@angular/core';
 import {MatDialog, MatDialogRef, MAT_DIALOG_DATA} from '@angular/material/dialog';
 import { ApiService } from 'src/app/core/services/api/api.service';
-import * as moment from 'moment';
 
 export interface DialogData {
   id: string;
@@ -107,11 +106,6 @@ export class NetworkComponent implements OnInit {
         }
       );
     } 
-
-    formatDate(value) {
-      const date = moment.utc(value);
-      return moment(date).local().format('YYYY-MM-DD HH:mm');
-    }
 
     saveNetwork(){
       console.log(this.network);

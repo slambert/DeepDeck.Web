@@ -6,7 +6,6 @@ import { AppRoutingModule } from './app.routing';
 import { AppComponent } from './app.component';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { HttpClientModule } from '@angular/common/http';
-import { MomentModule } from 'ngx-moment';
 
 import { SharedModule } from './shared/shared.module';
 import { CoreModule } from './core/core.module';
@@ -30,7 +29,6 @@ import { MatIconModule } from '@angular/material/icon';
     HttpClientModule,
     SharedModule,
     CoreModule,
-    MomentModule,
     SideNavModule,
     HeaderModule,
     SimpleModule,

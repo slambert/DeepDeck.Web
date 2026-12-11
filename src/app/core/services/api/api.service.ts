@@ -273,47 +273,6 @@ export class ApiService {
     );
   }
 
-  // saveCloud(data): Observable<any> {
-  //   let headers = new HttpHeaders();
-  //   headers = headers.set('Content-Type', 'application/json');
-  //   headers = headers.set('Accept-Language', 'es');
-  //   return this.http.post<any>(
-  //     '/save-cloud/',
-  //     JSON.stringify(data),
-  //     { headers }
-  //   ).pipe(
-  //     retry(1),
-  //     catchError(this.errorHandl)
-  //   );
-  // }
-
-  // saveDevice(data): Observable<any> {
-  //   let headers = new HttpHeaders();
-  //   headers = headers.set('Content-Type', 'application/json');
-  //   headers = headers.set('Accept-Language', 'es');
-  //   return this.http.post<any>(
-  //     '/save-device/',
-  //     JSON.stringify(data),
-  //     { headers }
-  //   ).pipe(
-  //     retry(1),
-  //     catchError(this.errorHandl)
-  //   );
-  // }
-
-  resetDevice(data): Observable<any> {
-    let headers = new HttpHeaders();
-    headers = headers.set('Content-Type', 'application/json');
-    headers = headers.set('Accept-Language', 'es');
-    return this.http.post<any>(
-      '/reset/',
-      JSON.stringify(data),
-      { headers }
-    ).pipe(
-      catchError(this.errorHandl)
-    );
-  }
-
 
   getCurrentConfigData(force): Observable<any> {
     if (this.currentConfig && !force) {
